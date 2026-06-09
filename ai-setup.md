@@ -1,4 +1,4 @@
-# Claude Code Instructions — LangChain Lead Gen
+# AI Setup Instructions — LangChain Lead Gen
 
 You are helping the user set up and run the LangChain Lead Gen app. Follow these steps in order. Check each prerequisite before proceeding. Tell the user what you're doing at each step.
 
