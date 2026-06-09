@@ -24,8 +24,8 @@ A Streamlit app that turns a Google Maps search query into a scored, enriched le
 **1. Clone and install dependencies**
 
 ```bash
-git clone https://github.com/Nimbleway/langchain-lead-gen
-cd langchain-lead-gen
+git clone https://github.com/Nimbleway/cookbook-langchain-lead-gen
+cd cookbook-langchain-lead-gen
 pip install -r requirements.txt
 ```
 

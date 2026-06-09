@@ -27,7 +27,7 @@ If missing: direct the user to https://pip.pypa.io/en/stable/installation/
 Check whether the repo is already cloned locally:
 
 ```bash
-ls langchain-lead-gen
+ls cookbook-langchain-lead-gen
 ```
 
 **If the directory exists** — navigate into it and pull the latest:
@@ -38,8 +38,8 @@ git pull
 
 **If it does not exist** — clone it:
 ```bash
-git clone https://github.com/Nimbleway/langchain-lead-gen
-cd langchain-lead-gen
+git clone https://github.com/Nimbleway/cookbook-langchain-lead-gen
+cd cookbook-langchain-lead-gen
 ```
 
 ---
